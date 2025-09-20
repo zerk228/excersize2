@@ -1,0 +1,89 @@
+
+#page-title {
+  text-align: center;
+  font-size: 28px;
+  margin: 20px 0;
+  color: darkblue;
+}
+
+
+table {
+  width: 70%;
+  margin: 0 auto 40px auto;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+th, td {
+  border: 1px solid #333;
+  padding: 10px;
+}
+
+thead {
+  background-color: lightblue;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+tbody tr:nth-child(odd) {
+  background-color: #fff;
+}
+
+
+.highlight-row {
+  background-color: lightcoral !important;
+  color: white;
+}
+
+
+#feedback-heading {
+  text-align: center;
+  margin-bottom: 15px;
+  color: darkgreen;
+}
+
+.form-container {
+  width: 400px;
+  margin: 0 auto 50px auto;
+  background-color: #f2f2f2;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.form-container label {
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: bold;
+}
+
+.form-container input,
+.form-container select,
+.form-container textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.form-container textarea {
+  resize: vertical;
+  height: 100px;
+}
+
+.form-container button {
+  width: 100%;
+  background-color: darkblue;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.form-container button:hover {
+  background-color: navy;
+}
